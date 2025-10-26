@@ -1,5 +1,5 @@
 # Default is "World"
-# Author: Angel Antonio Guzman Leyva (4n70n1017xd@gmail.com)
+# Author: The Gitem Team
 name = ARGV.first || "World"
 
 puts "Hello, #{name}!"
