@@ -1,3 +1,4 @@
+# This is a new comment
 require 'greeter'
 # Default is World
 name = ARGV.first || "World"
